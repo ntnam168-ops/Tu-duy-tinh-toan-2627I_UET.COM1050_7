@@ -2,7 +2,7 @@ import sys
 ar = []
 for l in sys.stdin:
 	ar.append(int(l))
-ar.sort()
+ar=list(set(ar))
 if len(ar) < 3:
 	print('-')
 else:
